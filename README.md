@@ -7,6 +7,8 @@ bought from and fed into the grid, battery charge and power, and two energy
 indexes (production, energy bought) behind a plausibility guard. **Never
 tested with a real account nor a real device. Not affiliated with Sungrow.**
 
+Sungrow and its logo are trademarks of Sungrow Power Supply Co., Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Sungrow Power Supply Co., Ltd.
+
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
 ## How it works

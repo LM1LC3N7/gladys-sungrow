@@ -8,7 +8,7 @@ commandé (ni mode de batterie, ni limite d'injection).
 > vrai compte** iSolarCloud, et **jamais testé avec un vrai appareil**
 > (onduleur, batterie) pour l'instant : il suit la bibliothèque `pysolarcloud`
 > (MIT), utilisée par Home Assistant. Vos retours sont les bienvenus sur le
-> forum Gladys. Sungrow et iSolarCloud sont des marques de leur propriétaire.
+> forum Gladys. Sungrow et son logo sont des marques de Sungrow Power Supply Co., Ltd. Cette intégration est non officielle, sans lien avec Sungrow Power Supply Co., Ltd. ni approuvée par elle. iSolarCloud est une marque de son propriétaire.
 
 ## Ce que vous obtenez
 

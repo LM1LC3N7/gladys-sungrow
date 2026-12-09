@@ -203,3 +203,4 @@ lifetime / 2)`, floored at the last renewal + 1 minute and at the end of a
 - **Not checked here (PIPELINE step 1, main session)**: duplicates in the
   store, the core and the forum were checked when the batch was proposed
   (lot 10, `_ref/lot10/proposition.md`).
+- Official logo (rule of Louis 2026-12-05): permitted. Logo read in the header of https://www.sungrowpower.com (no brand rule, no logo clause in /en/disclaimer). Owner: the disclaimer says the site is published by Sungrow Power Supply Co., Ltd. (footer: © SUNGROW).

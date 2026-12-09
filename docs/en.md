@@ -7,8 +7,7 @@ battery mode, no feed-in limit).
 > Unofficial connector, **not affiliated with Sungrow**. **Never tested with a
 > real account** on iSolarCloud, and **never tested with a real device**
 > (inverter, battery) yet: it follows the `pysolarcloud` library (MIT), used
-> by Home Assistant. Feedback is welcome on the Gladys forum. Sungrow and
-> iSolarCloud are trademarks of their owner.
+> by Home Assistant. Feedback is welcome on the Gladys forum. Sungrow and its logo are trademarks of Sungrow Power Supply Co., Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Sungrow Power Supply Co., Ltd. iSolarCloud is a trademark of its owner.
 
 ## What you get
 
